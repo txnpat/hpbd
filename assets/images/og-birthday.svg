@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1026"/>
+      <stop offset="1" stop-color="#292858"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#f6c453" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#f6c453" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <circle cx="600" cy="315" r="360" fill="url(#glow)"/>
+  <g fill="#fff2c7">
+    <circle cx="134" cy="116" r="3"/><circle cx="261" cy="214" r="2"/>
+    <circle cx="1056" cy="145" r="3"/><circle cx="942" cy="389" r="2"/>
+    <circle cx="180" cy="475" r="2"/><circle cx="1030" cy="510" r="3"/>
+    <path d="m366 134 5 13 13 5-13 5-5 13-5-13-13-5 13-5 5-13Zm465 308 4 10 10 4-10 4-4 10-4-10-10-4 10-4 4-10Z"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="600" y="246" fill="#ffe6a0" font-size="24" letter-spacing="8">MỘT ĐÊM ĐẦY SAO DÀNH RIÊNG CHO BẠN</text>
+    <text x="600" y="349" fill="#fff8ee" font-size="66" font-weight="700">Chúc mừng sinh nhật</text>
+    <text x="600" y="438" fill="#ffd6e0" font-size="76" font-style="italic">Minh Anh!</text>
+    <text x="600" y="515" fill="#d8d7e8" font-size="22">Một tuổi mới thật nhiều yêu thương và nhiệm màu</text>
+  </g>
+</svg>

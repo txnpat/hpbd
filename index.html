@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1026">
+  <meta name="description" content="Một bất ngờ nhỏ, thật nhiều yêu thương và những lời chúc dành riêng cho ngày đặc biệt của bạn.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="Đêm sinh nhật nhiệm màu">
+  <meta property="og:title" content="Chúc mừng sinh nhật, HUY HOÀNG!">
+  <meta property="og:description" content="Cùng mở món quà nhỏ và lưu giữ những khoảnh khắc thật đẹp nhé.">
+  <meta property="og:image" content="./assets/images/og-birthday.svg">
+
+  <title>Chúc mừng sinh nhật, Minh Anh!</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./js/config.js"></script>
+  <script>
+    /* Tải thư viện không chặn mã chính; lỗi CDN sẽ tự chuyển sang hiệu ứng dự phòng. */
+    (function () {
+      function loadScript(url, next) {
+        var script = document.createElement("script");
+        script.src = url;
+        script.async = true;
+        script.onload = next;
+        script.onerror = next;
+        document.head.appendChild(script);
+      }
+      loadScript("https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js", function () {});
+      loadScript("https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js", function () {
+        if (window.gsap) {
+          loadScript("https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js", function () {
+            if (window.ScrollTrigger) window.dispatchEvent(new Event("birthday:gsap-ready"));
+          });
+        }
+      });
+      loadScript("https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js", function () {});
+    }());
+  </script>
+  <script defer src="./js/effects.js"></script>
+  <script defer src="./js/main.js"></script>
+</head>
+<body class="is-locked">
+  <a class="skip-link" href="#main-content">Bỏ qua phần mở đầu</a>
+
+  <div class="site-shell">
+    <canvas class="star-canvas" id="star-canvas" aria-hidden="true"></canvas>
+    <div class="ambient ambient--one" aria-hidden="true"></div>
+    <div class="ambient ambient--two" aria-hidden="true"></div>
+    <div class="star-field" aria-hidden="true"></div>
+    <div class="balloon-layer" id="balloon-layer" aria-hidden="true"></div>
+
+    <section class="intro-overlay is-open" id="intro" tabindex="-1" aria-labelledby="intro-title">
+      <div class="intro-card glass-card">
+        <div class="gift-wrap" aria-hidden="true">
+          <svg class="gift-sparkles" viewBox="0 0 260 210" role="presentation">
+            <path d="M35 54v18m-9-9h18M219 43v20m-10-10h20M211 158v14m-7-7h14" />
+            <path d="m76 32 3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8Zm111 102 2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6Z" />
+          </svg>
+          <svg class="gift-box" viewBox="0 0 180 170" role="img" aria-label="Hộp quà màu vàng đang tỏa sáng">
+            <defs>
+              <linearGradient id="gift-ribbon" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#ffe59a" />
+                <stop offset="1" stop-color="#e9a832" />
+              </linearGradient>
+              <linearGradient id="gift-paper" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#ffd6e0" />
+                <stop offset="1" stop-color="#f1a9c1" />
+              </linearGradient>
+            </defs>
+            <ellipse cx="90" cy="151" rx="62" ry="10" fill="#f6c453" opacity=".17" />
+            <g class="gift-lid">
+            <path d="M53 42c-15-18-35-9-25 5 7 10 27 9 45 5-3-16-9-31-20-32-13-1-12 14 0 22Z" fill="none" stroke="url(#gift-ribbon)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M127 42c15-18 35-9 25 5-7 10-27 9-45 5 3-16 9-31 20-32 13-1 12 14 0 22Z" fill="none" stroke="url(#gift-ribbon)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M38 58a6 6 0 0 1 6-6h92a6 6 0 0 1 6 6v19H38V58Z" fill="#ffe3eb" />
+            </g>
+            <path d="M48 69h84v67a9 9 0 0 1-9 9H57a9 9 0 0 1-9-9V69Z" fill="url(#gift-paper)" />
+            <path d="M81 52h18v93H81z" fill="url(#gift-ribbon)" />
+            <path d="M44 78h92" stroke="#fff4f7" stroke-width="2" opacity=".75" />
+            <path d="m90 93 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L90 93Z" fill="#fff9e9" />
+          </svg>
+        </div>
+        <p class="eyebrow">Một điều bất ngờ đang chờ Hoàng</p>
+        <h1 class="intro-title" id="intro-title">Dành riêng cho <span id="recipient-name-intro">Minh Anh</span></h1>
+        <p class="intro-copy">Hãy dành một chút thời gian để mở món quà sinh nhật nhỏ này nhé.</p>
+        <button class="button button--gold intro-open" id="open-surprise" type="button">
+          <span aria-hidden="true">✦</span>
+          Chạm để mở bất ngờ
+          <span aria-hidden="true">✦</span>
+        </button>
+        
+      </div>
+    </section>
+
+    <main id="main-content">
+      <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Hôm nay là ngày của Hoàng nè <span class="eyebrow-line"></span></p>
+          <h1 class="hero-title" id="hero-title">Chúc mừng sinh nhật,<br><span class="script-text"><span id="recipient-name-hero">Minh Anh</span>!</span></h1>
+          <div class="age-badge">
+            <span class="age-badge__sparkle" aria-hidden="true">✦</span>
+            <span>Tuổi mới <strong id="recipient-age">25</strong> — rực rỡ hơn nhé!</span>
+            <span class="age-badge__sparkle" aria-hidden="true">✦</span>
+          </div>
+          <p class="hero-note">Mong hôm nay dịu dàng như ánh sao, ấm áp như những người luôn thương em.</p>
+          <p class="typed-wish-line" aria-label="Lời chúc sinh nhật">
+            <span id="typed-wish" aria-live="polite">Chúc em luôn bình yên và hạnh phúc.</span>
+          </p>
+          <a class="text-link" href="#memories">Cùng xem những khoảnh khắc đẹp <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="cake-scene" data-reveal="fade-up" aria-label="Bánh sinh nhật với ba ngọn nến đang sáng">
+          <div class="cake-glow" aria-hidden="true"></div>
+          <div class="mic-feedback" id="mic-feedback" hidden>
+            <span class="mic-feedback__ring" aria-hidden="true"><span id="mic-ring-level"></span></span>
+            <span class="mic-feedback__meter" aria-hidden="true"><span id="mic-meter-level"></span></span>
+            <span class="mic-feedback__status" id="mic-status" role="status" aria-live="polite"></span>
+          </div>
+          <svg class="cake-svg" viewBox="0 0 360 290" role="img" aria-labelledby="cake-title cake-desc">
+            <title id="cake-title">Bánh sinh nhật màu kem</title>
+            <desc id="cake-desc">Chiếc bánh nhiều tầng trang trí dâu tây, kem và ba ngọn nến vàng.</desc>
+            <defs>
+              <linearGradient id="cake-icing" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#fff0df" />
+                <stop offset="1" stop-color="#f5c9ad" />
+              </linearGradient>
+              <linearGradient id="cake-base" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#dc8a85" />
+                <stop offset="1" stop-color="#ad5968" />
+              </linearGradient>
+              <linearGradient id="candle-wax" x1="0" x2="1">
+                <stop stop-color="#fff2ca" />
+                <stop offset="1" stop-color="#f6c453" />
+              </linearGradient>
+              <filter id="candle-glow" x="-100%" y="-100%" width="300%" height="300%">
+                <feGaussianBlur stdDeviation="5" result="blur" />
+                <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+              </filter>
+            </defs>
+            <ellipse cx="180" cy="258" rx="126" ry="15" fill="#090d20" opacity=".45" />
+            <ellipse cx="180" cy="245" rx="126" ry="19" fill="#f6c453" opacity=".86" />
+            <path d="M72 181h216v62a13 13 0 0 1-13 13H85a13 13 0 0 1-13-13v-62Z" fill="url(#cake-base)" />
+            <ellipse cx="180" cy="181" rx="108" ry="25" fill="#f7d4c1" />
+            <path d="M90 111h180v69a12 12 0 0 1-12 12H102a12 12 0 0 1-12-12v-69Z" fill="url(#cake-icing)" />
+            <ellipse cx="180" cy="111" rx="90" ry="23" fill="#fff2df" />
+            <path d="M91 119c9 0 9 17 18 17s9-17 18-17 9 17 18 17 9-17 18-17 9 17 18 17 9-17 18-17 9 17 18 17 9-17 18-17 9 17 18 17 9-17 18-17" fill="none" stroke="#f4b6bc" stroke-width="7" stroke-linecap="round" />
+            <path d="M137 90h13v-40a6.5 6.5 0 0 0-13 0v40Zm33 0h13V37a6.5 6.5 0 0 0-13 0v53Zm33 0h13V50a6.5 6.5 0 0 0-13 0v40Z" fill="url(#candle-wax)" />
+            <path class="candle-flame" d="M143.5 41c-11-12 1-22 0-31 13 12 14 23 0 31Z" fill="#ffd56e" filter="url(#candle-glow)" />
+            <path class="candle-flame candle-flame--middle" d="M176.5 28c-11-12 1-22 0-31 13 12 14 23 0 31Z" fill="#ffd56e" filter="url(#candle-glow)" />
+            <path class="candle-flame candle-flame--right" d="M209.5 41c-11-12 1-22 0-31 13 12 14 23 0 31Z" fill="#ffd56e" filter="url(#candle-glow)" />
+            <g class="candle-smoke" aria-hidden="true">
+              <path class="candle-smoke__trail" d="M143 45c-8-8 7-12 0-20-4-4-2-7 1-10" />
+              <path class="candle-smoke__trail" d="M176 32c-8-8 7-12 0-20-4-4-2-7 1-10" />
+              <path class="candle-smoke__trail" d="M209 45c-8-8 7-12 0-20-4-4-2-7 1-10" />
+            </g>
+            <circle cx="124" cy="180" r="10" fill="#e98c92" /><circle cx="235" cy="181" r="10" fill="#e98c92" />
+            <path d="M120 178c2-9 10-9 12 0-4 0-8 3-11 6m101-6c2-9 10-9 12 0-4 0-8 3-11 6" fill="#f7a6a1" />
+            <path d="M114 220c5 0 5 8 10 8s5-8 10-8 5 8 10 8 5-8 10-8 5 8 10 8 5-8 10-8 5 8 10 8 5-8 10-8 5 8 10 8 5-8 10-8 5 8 10 8 5-8 10-8 5 8 10 8 5-8 10-8" fill="none" stroke="#f8c5b0" stroke-width="4" stroke-linecap="round" />
+            <path d="M76 242h208" stroke="#fff1cd" stroke-width="3" stroke-linecap="round" opacity=".8" />
+          </svg>
+          <div class="cake-controls">
+            <p class="wish-prompt" id="wish-prompt">Nhắm mắt lại, ước một điều thật đẹp nhé…</p>
+            <div class="candle-actions">
+              <button class="button button--soft" id="blow-candles" type="button">
+                <span aria-hidden="true">✧</span> Thổi nến
+              </button>
+              <button class="button button--mic" id="mic-blow" type="button" aria-pressed="false">
+                <span aria-hidden="true">♩</span> Dùng micro để thổi
+              </button>
+            </div>
+            <p class="wish-result" id="wish-result" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="memories section-wrap" id="memories" aria-labelledby="memories-title">
+        <div class="section-heading">
+          <p class="eyebrow">Những điều dễ thương</p>
+          <h2 id="memories-title">Góc <span class="script-text">kỷ niệm</span></h2>
+          
+        </div>
+
+        <div class="gallery-grid" id="memory-gallery">
+          <article class="memory-card memory-card--tilt-left" data-reveal="fade-up" tabindex="0" role="button" aria-pressed="false" aria-label="Lật thẻ kỷ niệm: Một ngày đầy nắng">
+            <div class="memory-card__inner">
+              <div class="memory-card__face memory-card__front">
+                <div class="polaroid-photo photo-art photo-art--sunshine" role="img" aria-label="Minh họa mặt trời và hoa trên nền vàng dịu">
+                  <svg viewBox="0 0 240 180" aria-hidden="true"><circle cx="120" cy="79" r="38" fill="#ffe9a8" /><path d="M0 142c43-36 71 21 118-9s72-8 122-40v87H0Z" fill="#9ab89e" /><path d="M0 158c48-31 81 7 123-8s73-15 117 4v26H0Z" fill="#688a76" /><path d="M47 120c-7-32 6-46 18-52m-18 52c-17-9-28-24-30-39m30 39c16-20 25-22 38-23" fill="none" stroke="#526f61" stroke-width="4" stroke-linecap="round" /><circle cx="47" cy="69" r="11" fill="#ffd6e0" /><circle cx="30" cy="81" r="9" fill="#f2b4c3" /><circle cx="68" cy="96" r="10" fill="#f5c453" /><path d="M171 50v16m-8-8h16m27 39v12m-6-6h12" stroke="#fff9e7" stroke-width="3" stroke-linecap="round" /></svg>
+                </div>
+                <h3>Một ngày đầy nắng</h3>
+                <p>Tháng 06 · 2024</p>
+                <span class="flip-cue">Chạm để lật <span aria-hidden="true">↻</span></span>
+              </div>
+              <div class="memory-card__face memory-card__back"><span aria-hidden="true">✦</span><p>Mong ngày nào của bạn cũng có một chút nắng ấm như hôm ấy.</p></div>
+            </div>
+          </article>
+
+          <article class="memory-card memory-card--tilt-right" data-reveal="fade-up" tabindex="0" role="button" aria-pressed="false" aria-label="Lật thẻ kỷ niệm: Cùng nhau ngắm hoàng hôn">
+            <div class="memory-card__inner">
+              <div class="memory-card__face memory-card__front">
+                <div class="polaroid-photo photo-art photo-art--sunset" role="img" aria-label="Minh họa hoàng hôn hồng cam bên mặt hồ">
+                  <svg viewBox="0 0 240 180" aria-hidden="true"><defs><linearGradient id="sunset-sky" x2="0" y2="1"><stop stop-color="#f6b5ae" /><stop offset="1" stop-color="#f8d6a7" /></linearGradient></defs><path fill="url(#sunset-sky)" d="M0 0h240v180H0z" /><circle cx="174" cy="76" r="32" fill="#fff0bd" /><path d="M0 112c42-28 74-30 109-10 41-24 78-18 131 3v75H0Z" fill="#707995" /><path d="M0 127c47-11 67 6 109-3 46-10 91-4 131 7v49H0Z" fill="#414b70" /><path d="M152 120h45m-57 11h63m-48 12h37" stroke="#ffd6bd" stroke-width="3" opacity=".75" stroke-linecap="round" /><path d="m37 68 20-22 20 22m-12-13v31m79-34 14-15 14 15m-9-9v25" fill="none" stroke="#fff2e1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </div>
+                <h3>Hoàng hôn hôm ấy</h3>
+                <p>Tháng 09 · 2024</p>
+                <span class="flip-cue">Chạm để lật <span aria-hidden="true">↻</span></span>
+              </div>
+              <div class="memory-card__face memory-card__back"><span aria-hidden="true">♡</span><p>Cảm ơn vì đã biến một buổi chiều bình thường thành điều mình nhớ mãi.</p></div>
+            </div>
+          </article>
+
+          <article class="memory-card memory-card--tilt-right" data-reveal="fade-up" tabindex="0" role="button" aria-pressed="false" aria-label="Lật thẻ kỷ niệm: Tiếng cười trong chuyến đi">
+            <div class="memory-card__inner">
+              <div class="memory-card__face memory-card__front">
+                <div class="polaroid-photo photo-art photo-art--journey" role="img" aria-label="Minh họa những ngọn núi xanh trong chuyến đi">
+                  <svg viewBox="0 0 240 180" aria-hidden="true"><defs><linearGradient id="journey-sky" x2="0" y2="1"><stop stop-color="#bfd8dc" /><stop offset="1" stop-color="#f3e4c8" /></linearGradient></defs><path fill="url(#journey-sky)" d="M0 0h240v180H0z" /><circle cx="190" cy="42" r="19" fill="#fff0bd" /><path d="m0 118 59-72 47 63 35-48 99 89H0Z" fill="#829d9a" /><path d="m0 139 66-57 52 48 45-44 77 52v42H0Z" fill="#536e70" /><path d="m47 61 12-15 12 15-12-6Zm81 5 13-18 13 18-13-7Z" fill="#fff4e7" /><path d="M0 151c42-12 81 4 119-3s73-14 121-2v34H0Z" fill="#9cb99b" /><path d="M21 146c24-20 36-19 53 1m118-6 19-18 17 15" fill="none" stroke="#d8e8d2" stroke-width="3" stroke-linecap="round" /></svg>
+                </div>
+                <h3>Tiếng cười trên đường</h3>
+                <p>Tháng 12 · 2024</p>
+                <span class="flip-cue">Chạm để lật <span aria-hidden="true">↻</span></span>
+              </div>
+              <div class="memory-card__face memory-card__back"><span aria-hidden="true">✧</span><p>Đi đâu cũng vui, miễn là có những người khiến mình được là chính mình.</p></div>
+            </div>
+          </article>
+
+          <article class="memory-card memory-card--tilt-left" data-reveal="fade-up" tabindex="0" role="button" aria-pressed="false" aria-label="Lật thẻ kỷ niệm: Một buổi tối thật vui">
+            <div class="memory-card__inner">
+              <div class="memory-card__face memory-card__front">
+                <div class="polaroid-photo photo-art photo-art--starlight" role="img" aria-label="Minh họa bầu trời đêm xanh với những vì sao vàng">
+                  <svg viewBox="0 0 240 180" aria-hidden="true"><defs><linearGradient id="night-sky" x2="0" y2="1"><stop stop-color="#26315d" /><stop offset="1" stop-color="#665077" /></linearGradient></defs><path fill="url(#night-sky)" d="M0 0h240v180H0z" /><path d="m47 34 3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8Zm120 13 2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5ZM88 77l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#ffe7a2" /><circle cx="143" cy="48" r="2" fill="#fff" /><circle cx="69" cy="90" r="2" fill="#fff" /><path d="M0 137c42-31 71-15 111-26 50-15 90 8 129 21v48H0Z" fill="#28334d" /><path d="M0 153c53-23 91 0 127-12 45-15 83-2 113 9v30H0Z" fill="#18243c" /><path d="M26 121v33m18-42v47m152-36v37m18-44v51" stroke="#3d4963" stroke-width="5" stroke-linecap="round" /><circle cx="33" cy="121" r="13" fill="#edc4ce" /><circle cx="200" cy="112" r="15" fill="#d9c2c8" /></svg>
+                </div>
+                <h3>Một buổi tối thật vui</h3>
+                <p>Tháng 12 · 2026</p>
+                <span class="flip-cue">Chạm để lật <span aria-hidden="true">↻</span></span>
+              </div>
+              <div class="memory-card__face memory-card__back"><span aria-hidden="true">✦</span><p>Những tiếng cười nho nhỏ ấy luôn làm lòng mình sáng lên.</p></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="letter-section section-wrap" id="letter" aria-labelledby="letter-title">
+        <div class="section-heading">
+          <p class="eyebrow">Có vài lời muốn gửi bạn</p>
+          <h2 id="letter-title">Một bức thư <span class="script-text">nho nhỏ</span></h2>
+        </div>
+        <div class="letter-layout">
+          <div class="envelope" id="birthday-envelope" data-reveal="fade-up" role="button" tabindex="0" aria-expanded="false" aria-label="Mở phong bì thư chúc mừng sinh nhật">
+            <div class="envelope__letter" aria-hidden="true">
+              <span>Gửi Minh Anh,</span>
+              <span class="letter-lines"></span>
+              <span class="letter-lines letter-lines--short"></span>
+              <span class="envelope__mini-heart">♡</span>
+            </div>
+            <div class="envelope__body"></div>
+            <div class="envelope__flap"></div>
+            <div class="envelope__seal" aria-hidden="true">♥</div>
+          </div>
+          <article class="letter-paper" id="letter-paper">
+            <p class="letter-paper__date">Gửi Minh Anh, với thật nhiều thương mến</p>
+            <h3>Chúc mừng sinh nhật!</h3>
+            <div class="letter-content is-unopened" id="letter-content" aria-live="polite">
+              <p>Chúc mừng sinh nhật bạn! Mong tuổi mới sẽ mang đến thật nhiều ngày bình yên, những niềm vui bất ngờ và những điều khiến bạn mỉm cười từ tận đáy lòng.</p>
+              <p>Cảm ơn bạn vì đã luôn là một người thật đặc biệt — dịu dàng, chân thành và đem đến sự ấm áp cho những người bên cạnh. Mong rằng mọi yêu thương bạn trao đi sẽ quay về với bạn theo những cách đẹp đẽ nhất.</p>
+              <p>Hãy cứ đi theo nhịp của riêng mình, tin vào những điều bạn đang ấp ủ và đừng quên tự hào về tất cả những gì mình đã đi qua. Dù hôm nay hay bất kỳ ngày nào khác, bạn luôn xứng đáng được yêu thương và nâng niu.</p>
+              <p>Chúc bạn có một ngày sinh nhật ngập tràn tiếng cười, bánh thật ngon và những cái ôm thật ấm. Mong năm mới của bạn lấp lánh như bầu trời đêm nay!</p>
+            </div>
+            <p class="letter-signature">Thương mến,<br><span class="script-text">Người luôn quý bạn</span></p>
+            <button class="button button--gold letter-read" id="read-letter" type="button">Đọc ngay</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="finale section-wrap" id="finale" data-reveal="fade-up" aria-labelledby="finale-title">
+        <div class="finale-stars" aria-hidden="true">✦　⋆　✧　⋆　✦</div>
+        <p class="eyebrow">Và điều cuối cùng…</p>
+        <h2 id="finale-title">Chúc em một năm mới <span class="script-text">thật nhiệm màu</span></h2>
+        <p>Mong những điều tốt đẹp nhất sẽ luôn tìm được đường đến bên em.</p>
+        <div class="finale-actions">
+          <button class="button button--gold" id="more-confetti" type="button"><span aria-hidden="true">✧</span> Bắn thêm pháo giấy</button>
+          <button class="button button--outline" id="restart-surprise" type="button"><span aria-hidden="true">↺</span> Xem lại từ đầu</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Được làm bằng <span aria-label="tình yêu">♡</span> dành riêng cho Minh Anh</p>
+    </footer>
+  </div>
+
+  <aside class="music-player glass-card" id="music-player" aria-label="Trình phát nhạc nền">
+    <button class="vinyl-button" id="music-toggle" type="button" aria-label="Phát nhạc" aria-pressed="false">
+      <span class="vinyl-disc" aria-hidden="true"><span></span></span>
+      <span class="music-state-icon" aria-hidden="true">▶</span>
+    </button>
+    <div class="music-info" id="music-info">
+      <p class="music-label">Giai điệu sinh nhật</p>
+      <p class="music-title" id="music-title">Birthday · Instrumental</p>
+      <label class="volume-control" for="music-volume"><span aria-hidden="true">♪</span><input id="music-volume" type="range" min="0" max="1" step="0.01" value="0.6" aria-label="Âm lượng nhạc"></label>
+    </div>
+    <button class="music-collapse" id="music-collapse" type="button" aria-label="Thu gọn trình phát" aria-expanded="true" aria-controls="music-info">
+      <span aria-hidden="true">⌄</span>
+    </button>
+  </aside>
+
+  <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+</body>
+</html>
